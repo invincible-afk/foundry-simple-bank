@@ -1,8 +1,8 @@
-# 🏦 SimpleBank - Foundry Smart Contract
+#  SimpleBank - Foundry Smart Contract
 
 Sistema bancario descentralizado simple implementado en Solidity usando Foundry.
 
-## 📋 Características
+##  Características
 
 - ✅ Depósito de ETH
 - ✅ Retiro de ETH con validaciones
@@ -10,13 +10,13 @@ Sistema bancario descentralizado simple implementado en Solidity usando Foundry.
 - ✅ Sistema de eventos completo
 - ✅ Suite de tests exhaustiva (100% coverage)
 
-## 🛠️ Stack Tecnológico
+##  Stack Tecnológico
 
 - **Solidity** ^0.8.13
 - **Foundry** (Forge, Cast, Anvil, Chisel)
 - **forge-std** para testing
 
-## 🚀 Instalación y Uso
+##  Instalación y Uso
 ```bash
 # Clonar el repositorio
 git clone https://github.com/TU_USUARIO/my-dApp.git
@@ -35,7 +35,7 @@ forge test
 forge test --gas-report
 ```
 
-## 🧪 Testing
+##  Testing
 
 El proyecto incluye **7 tests completos**:
 ```bash
@@ -53,7 +53,7 @@ El proyecto incluye **7 tests completos**:
 forge test -vv
 ```
 
-## 📊 Gas Report
+##  Gas Report
 
 | Función | Gas Promedio | Gas Min | Gas Max |
 |---------|--------------|---------|---------|
@@ -64,7 +64,7 @@ forge test -vv
 
 **Deployment Cost:** 529,736 gas
 
-## 📚 Conceptos Aplicados
+##  Conceptos Aplicados
 
 - **Mappings** para almacenamiento eficiente
 - **Events** para logging on-chain
@@ -79,7 +79,7 @@ forge test -vv
 - `vm.expectEmit()` - Validar eventos
 - **Fuzz testing** con valores aleatorios
 
-## 📁 Estructura del Proyecto
+##  Estructura del Proyecto
 ```
 my-dApp/
 ├── src/
@@ -95,7 +95,7 @@ my-dApp/
 └── foundry.toml             # Configuración
 ```
 
-## 🎓 Aprendizaje
+##  Aprendizaje
 
 Este proyecto es parte de mi journey aprendiendo desarrollo blockchain con Foundry.
 
@@ -106,7 +106,7 @@ Este proyecto es parte de mi journey aprendiendo desarrollo blockchain con Found
 - ✅ Fuzz testing para edge cases
 - ✅ Gas optimization awareness
 
-## 🔜 Próximos Pasos
+##  Próximos Pasos
 
 - [ ] Agregar sistema de intereses
 - [ ] Implementar límites de retiro diario
@@ -114,11 +114,11 @@ Este proyecto es parte de mi journey aprendiendo desarrollo blockchain con Found
 - [ ] Deploy en testnet
 - [ ] Verificación en Etherscan
 
-## 📄 Licencia
+##  Licencia
 
 MIT License
 
-## 👤 Autor
+##  Autor
 
 **Max Ramo**
 - GitHub: [@invincible-afk](https://github.com/invincible-afk)
